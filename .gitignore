@@ -1,0 +1,16 @@
+node_modules/
+.env*
+!.env.example
+!app/.env.example
+*.local
+.DS_Store
+Thumbs.db
+supabase/.temp/
+supabase/.branches/
+.idea/
+.vscode/
+app/.next/
+app/out/
+.vercel
+npm-debug.log*
+yarn-debug.log*
